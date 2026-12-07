@@ -268,3 +268,13 @@
 		transform: none;
 	}
 }
+
+/* ---------- Mobile (Elementor mobile breakpoint, ≤767px) ----------
+ * The switcher matches the 44px menu button: 44px touch target.
+ */
+@media (max-width: 767px) {
+	.qp-lang-switcher__button {
+		height: 44px;
+		padding: 0 11px;
+	}
+}
