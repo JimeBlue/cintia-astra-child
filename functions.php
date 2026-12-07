@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'CINTIA_CHILD_VERSION', '0.3.1' );
+define( 'CINTIA_CHILD_VERSION', '0.4.1' );
 
 /**
  * Load the child theme's stylesheet after Astra's.
@@ -59,3 +59,8 @@ add_action( 'wp_enqueue_scripts', function () {
  * Hero statue animation: [hero_statue] shortcode and its CSS.
  */
 require_once get_stylesheet_directory() . '/inc/hero-statue.php';
+
+/**
+ * Language switcher: [cintia_language_switcher] (needs TranslatePress).
+ */
+require_once get_stylesheet_directory() . '/inc/language-switcher.php';

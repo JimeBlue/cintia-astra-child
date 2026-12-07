@@ -67,3 +67,146 @@
 	-webkit-mask: url("../img/icon-globe.svg") center / contain no-repeat;
 	mask: url("../img/icon-globe.svg") center / contain no-repeat;
 }
+
+/* ==========================================================
+ * Language switcher: [cintia_language_switcher]
+ * (inc/language-switcher.php + assets/js/language-switcher.js)
+ * Button: globe + code, 1px line-strong border, radius 12, 42px.
+ * Menu: white, radius-lg, shadow-float; current language on paper
+ * with a blue check.
+ * ========================================================== */
+
+.qp-lang-switcher {
+	position: relative;
+	display: inline-block;
+	font-family: "Inter", sans-serif;
+}
+
+.qp-lang-switcher__button {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	box-sizing: border-box;
+	height: 42px;
+	margin: 0;
+	padding: 0 15px;
+	font: 600 14px/1.2 "Inter", sans-serif;
+	letter-spacing: 0;
+	text-transform: none;
+	color: #1F1E1C;
+	background: transparent;
+	border: 1px solid #DAD7D0;
+	border-radius: 12px;
+	box-shadow: none;
+	cursor: pointer;
+	transition: border-color .15s ease, background-color .15s ease, transform .1s ease;
+	-webkit-tap-highlight-color: transparent;
+}
+
+/* Astra styles every <button>; keep ours quiet on hover/focus. */
+.qp-lang-switcher__button:hover,
+.qp-lang-switcher__button:focus {
+	color: #1F1E1C;
+	background: transparent;
+}
+
+@media (hover: hover) {
+	.qp-lang-switcher__button:hover {
+		border-color: #1F1E1C;
+	}
+}
+
+.qp-lang-switcher__button[aria-expanded="true"] {
+	border-color: #1F1E1C;
+}
+
+.qp-lang-switcher__button:active {
+	transform: scale(.97);
+	background-color: #FBFAF8;
+}
+
+.qp-lang-switcher__button:focus-visible {
+	outline: 2px solid #1F6FEB;
+	outline-offset: 2px;
+}
+
+.qp-lang-switcher__globe {
+	flex: none;
+	display: block;
+}
+
+/* Menu */
+.qp-lang-switcher__menu {
+	position: absolute;
+	top: calc(100% + 8px);
+	right: 0;
+	z-index: 1000;
+	box-sizing: border-box;
+	min-width: 180px;
+	margin: 0;
+	padding: 6px;
+	list-style: none;
+	background: #FFFFFF;
+	border: 1px solid #E6E4DF;
+	border-radius: 18px;
+	box-shadow: 0 8px 24px rgba(31, 30, 28, .08);
+	animation: qp-lang-in .15s ease-out;
+}
+
+.qp-lang-switcher__menu[hidden] {
+	display: none;
+}
+
+.qp-lang-switcher__menu li {
+	margin: 0;
+	padding: 0;
+}
+
+.qp-lang-switcher__item {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 10px 12px;
+	font: 500 15px/1.2 "Inter", sans-serif;
+	color: #1F1E1C !important;
+	text-decoration: none !important;
+	border-radius: 10px;
+	transition: background-color .15s ease;
+}
+
+@media (hover: hover) {
+	.qp-lang-switcher__item:hover {
+		background-color: #F7F6F3;
+	}
+}
+
+.qp-lang-switcher__item[aria-checked="true"] {
+	font-weight: 600;
+	background-color: #F7F6F3;
+}
+
+.qp-lang-switcher__check {
+	flex: none;
+	color: #1F6FEB;
+}
+
+.qp-lang-switcher__item:focus-visible {
+	outline: 2px solid #1F6FEB;
+	outline-offset: -2px;
+}
+
+@keyframes qp-lang-in {
+	from { opacity: 0; transform: translateY(-4px); }
+	to   { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.qp-lang-switcher__menu {
+		animation: none;
+	}
+
+	.qp-lang-switcher__button:active {
+		transform: none;
+	}
+}
