@@ -210,3 +210,61 @@
 		transform: none;
 	}
 }
+
+/* ==========================================================
+ * Icon button (menu button): [cintia_menu_button]
+ * 44×44, light border, stroke icon in currentColor.
+ * ========================================================== */
+
+.qp-icon-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	width: 44px;
+	height: 44px;
+	margin: 0;
+	padding: 0;
+	color: #1F1E1C;
+	background: transparent;
+	border: 1px solid #DAD7D0;
+	border-radius: 12px;
+	box-shadow: none;
+	cursor: pointer;
+	transition: border-color .15s ease, background-color .15s ease, transform .1s ease;
+	-webkit-tap-highlight-color: transparent;
+}
+
+/* Astra styles every <button>; keep this one quiet. */
+.qp-icon-button:hover,
+.qp-icon-button:focus {
+	color: #1F1E1C;
+	background: transparent;
+}
+
+@media (hover: hover) {
+	.qp-icon-button:hover {
+		border-color: #1F1E1C;
+	}
+}
+
+.qp-icon-button:active {
+	transform: scale(.97);
+	background-color: #FBFAF8;
+}
+
+.qp-icon-button:focus-visible {
+	outline: 2px solid #1F6FEB;
+	outline-offset: 2px;
+}
+
+.qp-icon-button svg {
+	display: block;
+	flex: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.qp-icon-button:active {
+		transform: none;
+	}
+}
