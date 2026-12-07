@@ -4,7 +4,7 @@
  *
  * Top bar: brand + 44px close button (69px, line below)
  * Links:   Sora 34/1.1/700, 60px rows, 8px apart; current page: 3px underline 10px below
- * Footer:  52px dark "Book a lesson" (full width up to 560px)
+ * Footer:  52px dark "Book a lesson", full width; mobile only (on tablet the header shows it)
  * Motion:  slides in 0.34s cubic-bezier(.22,1,.36,1), out 0.26s cubic-bezier(.4,0,1,1)
  */
 
@@ -193,10 +193,15 @@ html:has(.qp-mobile-menu[open]) {
 	-webkit-tap-highlight-color: transparent;
 }
 
-@media (max-width: 560px) {
-	.qp-mobile-menu__cta {
-		display: flex;
-		width: 100%;
+/* Mobile only: full width. On tablet the header already shows "Book a lesson". */
+.qp-mobile-menu__cta {
+	display: flex;
+	width: 100%;
+}
+
+@media (min-width: 768px) {
+	.qp-mobile-menu__footer {
+		display: none;
 	}
 }
 
