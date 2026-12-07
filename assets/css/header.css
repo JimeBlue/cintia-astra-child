@@ -108,6 +108,8 @@
 .qp-lang-switcher__button:focus {
 	color: #1F1E1C;
 	background: transparent;
+	border-color: #DAD7D0; /* Astra colours the border of a focused button */
+	box-shadow: none;
 }
 
 @media (hover: hover) {
@@ -240,6 +242,8 @@
 .qp-icon-button:focus {
 	color: #1F1E1C;
 	background: transparent;
+	border-color: #DAD7D0; /* Astra colours the border of a focused button */
+	box-shadow: none;
 }
 
 @media (hover: hover) {

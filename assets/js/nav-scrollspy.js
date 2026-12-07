@@ -11,7 +11,7 @@
 		return;
 	}
 
-	var links = document.querySelectorAll( '.qp-nav a[href*="#"]' );
+	var links = document.querySelectorAll( '.qp-nav a[href*="#"], .qp-mobile-menu__links a[href*="#"]' );
 	var map = [];
 
 	links.forEach( function ( link ) {
