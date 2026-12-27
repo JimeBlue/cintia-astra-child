@@ -6,6 +6,8 @@
  *   qp-btn-secondary  ink outline  ("See courses")
  *   qp-btn-dark       ink fill     ("Book a lesson" in the header)
  *   qp-btn-quiet      thin border  (EN language button in the header)
+ *   qp-btn-light      white fill   ("See course" on the blue, red and black course cards;
+ *                                  the yellow card uses qp-btn-dark)
  *
  * Elementor keeps each button's normal look (colour, padding, radius).
  * This file adds the states, so leave the Hover tab in Elementor empty:
@@ -175,6 +177,59 @@
 
 	.qp-btn-dark .elementor-button:active,
 	.qp-btn-quiet .elementor-button:active {
+		transform: none;
+	}
+}
+
+/* ==========================================================
+ * Course cards: white button on a coloured card
+ * ========================================================== */
+
+.qp-btn-light .elementor-button {
+	transition:
+		transform .1s ease,
+		background-color .15s ease,
+		border-color .15s ease,
+		color .15s ease;
+	-webkit-tap-highlight-color: transparent;
+}
+
+@media (hover: hover) {
+	/* Light turns into a white outline. */
+	.qp-btn-light .elementor-button:hover {
+		background-color: transparent !important;
+		border-color: #FFFFFF !important;
+		color: #FFFFFF !important;
+	}
+}
+
+@media (hover: none) {
+	.qp-btn-light .elementor-button:hover,
+	.qp-btn-light .elementor-button:focus {
+		background-color: #FFFFFF !important;
+		border-color: #FFFFFF !important;
+		color: #1F1E1C !important;
+	}
+}
+
+.qp-btn-light .elementor-button:active {
+	transform: scale(.97);
+	background-color: transparent !important;
+	border-color: #FFFFFF !important;
+	color: #FFFFFF !important;
+}
+
+.qp-btn-light .elementor-button:focus-visible {
+	outline: 2px solid #FFFFFF;
+	outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.qp-btn-light .elementor-button {
+		transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+	}
+
+	.qp-btn-light .elementor-button:active {
 		transform: none;
 	}
 }

@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'CINTIA_CHILD_VERSION', '0.6.3' );
+define( 'CINTIA_CHILD_VERSION', '0.7.0' );
 
 /**
  * Load the child theme's stylesheet after Astra's.
@@ -69,3 +69,8 @@ require_once get_stylesheet_directory() . '/inc/language-switcher.php';
  * Mobile/tablet menu: [cintia_menu_button].
  */
 require_once get_stylesheet_directory() . '/inc/mobile-menu.php';
+
+/**
+ * Course card animations: [course_general], [course_speaking], [course_travel], [course_work], [course_exam].
+ */
+require_once get_stylesheet_directory() . '/inc/course-animations.php';

@@ -1,0 +1,528 @@
+/**
+ * Course card animations: [course_general] [course_speaking] [course_travel] [course_work] [course_exam]
+ *
+ * Every scene is sized in cqw (1cqw = 1% of the animation's width),
+ * so it scales with its Elementor container.
+ */
+
+.course-anim {
+	container-type: inline-size;
+	width: 100%;
+	border-radius: 24px;
+	overflow: hidden;
+}
+
+.course-anim * {
+	box-sizing: border-box;
+}
+
+/* Keeps the widget at full width even if the container centres its content. */
+.elementor-widget-shortcode:has(.course-anim) {
+	width: 100%;
+}
+
+/* Warm grey 4:3 stage */
+.ca-scene {
+	position: relative;
+	height: 75cqw;
+	overflow: hidden;
+	background: linear-gradient(165deg, #F6F5F3 0%, #E3E1DC 100%);
+	font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+	text-align: left;
+}
+
+/* ---------- General English ---------- */
+.gc-stage {
+	position: absolute;
+	inset: 0;
+	transform: translateY(-2.25cqw);
+}
+
+.gc-track {
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: -.25cqw;
+	font-family: 'Sora', ui-sans-serif, sans-serif;
+	font-size: 8.4cqw;
+	font-weight: 700;
+	line-height: 10cqw;
+	letter-spacing: -.02em;
+	text-align: center;
+	white-space: nowrap;
+	color: #BFBCB5;
+	will-change: transform;
+}
+
+.gc-track div {
+	height: 10cqw;
+}
+
+.gc-card {
+	position: absolute;
+	left: 24cqw;
+	top: 23.5cqw;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	width: 52cqw;
+	height: 32.5cqw;
+	padding: 3.4cqw 3.6cqw 3.2cqw;
+	border-radius: 3cqw;
+	background: #1F1E1C;
+	color: #FFFFFF;
+	box-shadow: 0 .4cqw 1cqw rgba(31, 30, 28, .10), 0 3cqw 7cqw rgba(31, 30, 28, .20);
+	transform: translateY(72cqw);
+	will-change: transform;
+}
+
+.gc-card.gc-1 {
+	transform: rotate(-6deg);
+}
+
+.gc-card:nth-of-type(odd) {
+	background: #FFFFFF;
+	color: #1F1E1C;
+}
+
+.gc-meta {
+	display: flex;
+	justify-content: space-between;
+	font-size: 2.4cqw;
+	font-weight: 600;
+	line-height: 1.3;
+	color: #C9C6BF;
+}
+
+.gc-card:nth-of-type(odd) .gc-meta {
+	color: #6B6964;
+}
+
+.gc-word {
+	font-family: 'Sora', ui-sans-serif, sans-serif;
+	font-size: 12cqw;
+	font-weight: 700;
+	line-height: 1.1;
+	letter-spacing: -.045em;
+}
+
+.gc-1 { animation: gc-1 20.8s linear -23.2s infinite; }
+@keyframes gc-1 {
+	0% { transform: translateY(72cqw) rotate(10deg); animation-timing-function: cubic-bezier(.5,0,.2,1); }
+	11.538% { transform: translateY(0) rotate(-6deg); }
+	25.000% { transform: translateY(0) rotate(-6deg); animation-timing-function: cubic-bezier(.5,0,.2,1); }
+	36.538%, 50% { transform: translateY(-72cqw) rotate(-22deg); }
+	50.01%, 100% { transform: translateY(72cqw) rotate(10deg); }
+}
+.gc-2 { animation: gc-2 20.8s linear -18s infinite; }
+@keyframes gc-2 {
+	0% { transform: translateY(72cqw) rotate(21deg); animation-timing-function: cubic-bezier(.5,0,.2,1); }
+	11.538% { transform: translateY(0) rotate(5deg); }
+	25.000% { transform: translateY(0) rotate(5deg); animation-timing-function: cubic-bezier(.5,0,.2,1); }
+	36.538%, 50% { transform: translateY(-72cqw) rotate(-11deg); }
+	50.01%, 100% { transform: translateY(72cqw) rotate(21deg); }
+}
+.gc-3 { animation: gc-3 20.8s linear -12.8s infinite; }
+@keyframes gc-3 {
+	0% { transform: translateY(72cqw) rotate(12deg); animation-timing-function: cubic-bezier(.5,0,.2,1); }
+	11.538% { transform: translateY(0) rotate(-4deg); }
+	25.000% { transform: translateY(0) rotate(-4deg); animation-timing-function: cubic-bezier(.5,0,.2,1); }
+	36.538%, 50% { transform: translateY(-72cqw) rotate(-20deg); }
+	50.01%, 100% { transform: translateY(72cqw) rotate(12deg); }
+}
+.gc-4 { animation: gc-4 20.8s linear -7.6s infinite; }
+@keyframes gc-4 {
+	0% { transform: translateY(72cqw) rotate(22deg); animation-timing-function: cubic-bezier(.5,0,.2,1); }
+	11.538% { transform: translateY(0) rotate(6deg); }
+	25.000% { transform: translateY(0) rotate(6deg); animation-timing-function: cubic-bezier(.5,0,.2,1); }
+	36.538%, 50% { transform: translateY(-72cqw) rotate(-10deg); }
+	50.01%, 100% { transform: translateY(72cqw) rotate(22deg); }
+}
+.gc-track { animation: gc-track 20.8s linear -2.4s infinite; }
+@keyframes gc-track {
+	0.000% { transform: translateY(-80cqw); animation-timing-function: cubic-bezier(.5,0,.2,1); }
+	11.538% { transform: translateY(-60cqw); }
+	25.000% { transform: translateY(-60cqw); animation-timing-function: cubic-bezier(.5,0,.2,1); }
+	36.538% { transform: translateY(-40cqw); }
+	50.000% { transform: translateY(-40cqw); animation-timing-function: cubic-bezier(.5,0,.2,1); }
+	61.538% { transform: translateY(-20cqw); }
+	75.000% { transform: translateY(-20cqw); animation-timing-function: cubic-bezier(.5,0,.2,1); }
+	86.538% { transform: translateY(0cqw); }
+	100% { transform: translateY(0); }
+}
+
+/* ---------- English for speaking and fluency ---------- */
+.sc-stage {
+	position: absolute;
+	inset: 0;
+	transform: translateY(-2.25cqw);
+}
+
+.sc-fade,
+.sc-track {
+	position: absolute;
+	inset: 0;
+}
+
+.sc-track {
+	transform: translateY(-37.1cqw);
+}
+
+.sc-bubble {
+	position: absolute;
+	padding: 2.5cqw 4cqw;
+	font-size: 4cqw;
+	font-weight: 500;
+	line-height: 5.4cqw;
+	letter-spacing: -.01em;
+	white-space: nowrap;
+	box-shadow: 0 .3cqw .8cqw rgba(31, 30, 28, .06), 0 1.6cqw 4cqw rgba(31, 30, 28, .10);
+}
+
+.sc-tutor {
+	left: 8cqw;
+	border-radius: 5cqw 5cqw 5cqw 1.4cqw;
+	background: #FFFFFF;
+	color: #1F1E1C;
+	transform-origin: 0 100%;
+}
+
+.sc-student {
+	right: 8cqw;
+	border-radius: 5cqw 5cqw 1.4cqw 5cqw;
+	background: #1F1E1C;
+	color: #FFFFFF;
+	transform-origin: 100% 100%;
+}
+
+.sc-typing {
+	display: flex;
+	align-items: center;
+	gap: 1.2cqw;
+	height: 10.4cqw;
+	padding: 0 4cqw;
+	opacity: 0;
+}
+
+.sc-typing span {
+	width: 1.5cqw;
+	height: 1.5cqw;
+	border-radius: 50%;
+	background: currentColor;
+	opacity: .5;
+}
+
+.sc-m1 { animation: sc-m1 19.6s linear -.3s infinite; }
+@keyframes sc-m1 {
+	0%, 2.041% { opacity: 0; transform: translateY(2.4cqw) scale(.94); animation-timing-function: cubic-bezier(.22,1,.36,1); }
+	6.633%, 100% { opacity: 1; transform: none; }
+}
+.sc-m2 { animation: sc-m2 19.6s linear -.3s infinite; }
+@keyframes sc-m2 {
+	0%, 16.327% { opacity: 0; transform: translateY(2.4cqw) scale(.94); animation-timing-function: cubic-bezier(.22,1,.36,1); }
+	20.918%, 100% { opacity: 1; transform: none; }
+}
+.sc-d2 { animation: sc-d2 19.6s linear -.3s infinite; }
+@keyframes sc-d2 {
+	0%, 9.694% { opacity: 0; transform: translateY(2.4cqw) scale(.94); animation-timing-function: cubic-bezier(.22,1,.36,1); }
+	13.265%, 16.327% { opacity: 1; transform: none; }
+	17.449%, 100% { opacity: 0; transform: none; }
+}
+.sc-m3 { animation: sc-m3 19.6s linear -.3s infinite; }
+@keyframes sc-m3 {
+	0%, 30.612% { opacity: 0; transform: translateY(2.4cqw) scale(.94); animation-timing-function: cubic-bezier(.22,1,.36,1); }
+	35.204%, 100% { opacity: 1; transform: none; }
+}
+.sc-d3 { animation: sc-d3 19.6s linear -.3s infinite; }
+@keyframes sc-d3 {
+	0%, 23.980% { opacity: 0; transform: translateY(2.4cqw) scale(.94); animation-timing-function: cubic-bezier(.22,1,.36,1); }
+	27.551%, 30.612% { opacity: 1; transform: none; }
+	31.735%, 100% { opacity: 0; transform: none; }
+}
+.sc-m4 { animation: sc-m4 19.6s linear -.3s infinite; }
+@keyframes sc-m4 {
+	0%, 44.898% { opacity: 0; transform: translateY(2.4cqw) scale(.94); animation-timing-function: cubic-bezier(.22,1,.36,1); }
+	49.490%, 100% { opacity: 1; transform: none; }
+}
+.sc-d4 { animation: sc-d4 19.6s linear -.3s infinite; }
+@keyframes sc-d4 {
+	0%, 38.265% { opacity: 0; transform: translateY(2.4cqw) scale(.94); animation-timing-function: cubic-bezier(.22,1,.36,1); }
+	41.837%, 44.898% { opacity: 1; transform: none; }
+	46.020%, 100% { opacity: 0; transform: none; }
+}
+.sc-m5 { animation: sc-m5 19.6s linear -.3s infinite; }
+@keyframes sc-m5 {
+	0%, 60.969% { opacity: 0; transform: translateY(2.4cqw) scale(.94); animation-timing-function: cubic-bezier(.22,1,.36,1); }
+	65.561%, 100% { opacity: 1; transform: none; }
+}
+.sc-d5 { animation: sc-d5 19.6s linear -.3s infinite; }
+@keyframes sc-d5 {
+	0%, 54.337% { opacity: 0; transform: translateY(2.4cqw) scale(.94); animation-timing-function: cubic-bezier(.22,1,.36,1); }
+	57.908%, 60.969% { opacity: 1; transform: none; }
+	62.092%, 100% { opacity: 0; transform: none; }
+}
+.sc-m6 { animation: sc-m6 19.6s linear -.3s infinite; }
+@keyframes sc-m6 {
+	0%, 77.041% { opacity: 0; transform: translateY(2.4cqw) scale(.94); animation-timing-function: cubic-bezier(.22,1,.36,1); }
+	81.633%, 100% { opacity: 1; transform: none; }
+}
+.sc-d6 { animation: sc-d6 19.6s linear -.3s infinite; }
+@keyframes sc-d6 {
+	0%, 70.408% { opacity: 0; transform: translateY(2.4cqw) scale(.94); animation-timing-function: cubic-bezier(.22,1,.36,1); }
+	73.980%, 77.041% { opacity: 1; transform: none; }
+	78.163%, 100% { opacity: 0; transform: none; }
+}
+.sc-track { animation: sc-track 19.6s linear -.3s infinite; }
+@keyframes sc-track {
+	0% { transform: translateY(0); }
+	54.337% { transform: translateY(0cqw); animation-timing-function: cubic-bezier(.45,0,.2,1); }
+	59.439% { transform: translateY(-13.1cqw); }
+	60.969% { transform: translateY(-13.1cqw); animation-timing-function: cubic-bezier(.45,0,.2,1); }
+	66.071% { transform: translateY(-18.5cqw); }
+	70.408% { transform: translateY(-18.5cqw); animation-timing-function: cubic-bezier(.45,0,.2,1); }
+	75.510% { transform: translateY(-31.7cqw); }
+	77.041% { transform: translateY(-31.7cqw); animation-timing-function: cubic-bezier(.45,0,.2,1); }
+	82.143% { transform: translateY(-37.1cqw); }
+	100% { transform: translateY(-37.1cqw); }
+}
+.sc-fade { animation: sc-fade 19.6s linear -.3s infinite; }
+@keyframes sc-fade {
+	0% { opacity: 1; }
+	95.408% { opacity: 1; animation-timing-function: ease-in-out; }
+	99.745%, 100% { opacity: 0; }
+}
+.sc-typing span { animation: sc-dot 1.2s ease-in-out infinite; }
+.sc-typing span:nth-child(2) { animation-delay: .18s; }
+.sc-typing span:nth-child(3) { animation-delay: .36s; }
+@keyframes sc-dot {
+	0%, 60%, 100% { opacity: .3; }
+	30% { opacity: .9; }
+}
+
+/* ---------- English for travel ---------- */
+.tb-board {
+	position: absolute;
+	left: 6.35cqw;
+	top: 14.8cqw;
+	width: 87.3cqw;
+	padding: 3.6cqw 3.2cqw 3.2cqw;
+	border-radius: 3cqw;
+	background: #1F1E1C;
+	color: #FFFFFF;
+	font-weight: 600;
+	box-shadow: 0 .4cqw 1cqw rgba(31, 30, 28, .10), 0 3cqw 7cqw rgba(31, 30, 28, .20);
+}
+
+.tb-head {
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 3cqw;
+	padding: 0 .4cqw;
+	font-size: 2.6cqw;
+	line-height: 1.3;
+	color: #C9C6BF;
+}
+
+.tb-places {
+	position: relative;
+	color: #FFFFFF;
+}
+
+.tb-places span {
+	position: absolute;
+	right: 0;
+	top: 0;
+	white-space: nowrap;
+	opacity: 0;
+}
+
+.tb-places .tb-l0 {
+	opacity: 1;
+}
+
+.tb-grid {
+	display: grid;
+	grid-template-columns: repeat(11, minmax(0, 1fr));
+	gap: .9cqw .5cqw;
+	font-size: 6cqw;
+}
+
+.tb-tile {
+	position: relative;
+	height: 10.2cqw;
+	border-radius: .9cqw;
+	overflow: hidden;
+	background: #1F1E1C;
+}
+
+.tb-tile i {
+	position: absolute;
+	inset: 0;
+	font-style: normal;
+	line-height: 10.2cqw;
+	text-align: center;
+	transform-origin: 50% 50%;
+}
+
+.tb-u {
+	background: #33322F;
+	clip-path: inset(0 0 50% 0);
+}
+
+.tb-b1, .tb-b2, .tb-b3, .tb-b4 { transform: scaleY(0); }
+.tb-d { clip-path: inset(calc(50% - .5px) 0 0 0); background: #2C2B28; }
+.tb-t0 { animation: tb-t0 20.8s linear infinite; }
+@keyframes tb-t0 {
+	0%, 13.462% { transform: scaleY(1); animation-timing-function: cubic-bezier(.55,0,.9,.5); }
+	15.144%, 99.999% { transform: scaleY(0); }
+	100% { transform: scaleY(1); }
+}
+.tb-b1 { clip-path: inset(calc(50% - 1.25px) 0 0 0); animation: tb-b1 20.8s linear infinite; }
+@keyframes tb-b1 {
+	0%, 15.144% { transform: scaleY(0); animation-timing-function: cubic-bezier(.15,.6,.35,1); }
+	16.827%, 99.999% { transform: scaleY(1); }
+	100% { transform: scaleY(0); }
+}
+.tb-t1 { animation: tb-t1 20.8s linear infinite; }
+@keyframes tb-t1 {
+	0%, 38.462% { transform: scaleY(1); animation-timing-function: cubic-bezier(.55,0,.9,.5); }
+	40.144%, 99.999% { transform: scaleY(0); }
+	100% { transform: scaleY(1); }
+}
+.tb-b2 { clip-path: inset(calc(50% - 2px) 0 0 0); animation: tb-b2 20.8s linear infinite; }
+@keyframes tb-b2 {
+	0%, 40.144% { transform: scaleY(0); animation-timing-function: cubic-bezier(.15,.6,.35,1); }
+	41.827%, 99.999% { transform: scaleY(1); }
+	100% { transform: scaleY(0); }
+}
+.tb-t2 { animation: tb-t2 20.8s linear infinite; }
+@keyframes tb-t2 {
+	0%, 63.462% { transform: scaleY(1); animation-timing-function: cubic-bezier(.55,0,.9,.5); }
+	65.144%, 99.999% { transform: scaleY(0); }
+	100% { transform: scaleY(1); }
+}
+.tb-b3 { clip-path: inset(calc(50% - 2.75px) 0 0 0); animation: tb-b3 20.8s linear infinite; }
+@keyframes tb-b3 {
+	0%, 65.144% { transform: scaleY(0); animation-timing-function: cubic-bezier(.15,.6,.35,1); }
+	66.827%, 99.999% { transform: scaleY(1); }
+	100% { transform: scaleY(0); }
+}
+.tb-t3 { animation: tb-t3 20.8s linear infinite; }
+@keyframes tb-t3 {
+	0%, 88.462% { transform: scaleY(1); animation-timing-function: cubic-bezier(.55,0,.9,.5); }
+	90.144%, 99.999% { transform: scaleY(0); }
+	100% { transform: scaleY(1); }
+}
+.tb-b4 { clip-path: inset(calc(50% - 3.5px) 0 0 0); animation: tb-b4 20.8s linear infinite; }
+@keyframes tb-b4 {
+	0%, 90.144% { transform: scaleY(0); animation-timing-function: cubic-bezier(.15,.6,.35,1); }
+	91.827%, 99.999% { transform: scaleY(1); }
+	100% { transform: scaleY(0); }
+}
+.tb-l0 { animation: tb-l0 20.8s linear infinite; }
+@keyframes tb-l0 {
+	0%, 15.865% { opacity: 1; transform: none; animation-timing-function: ease-in-out; }
+	18.269% { opacity: 0; transform: translateY(-1cqw); }
+	18.750%, 93.269% { opacity: 0; transform: translateY(1cqw); animation-timing-function: ease-in-out; }
+	96.154%, 100% { opacity: 1; transform: none; }
+}
+.tb-l1 { animation: tb-l1 20.8s linear infinite; }
+@keyframes tb-l1 {
+	0%, 18.269% { opacity: 0; transform: translateY(1cqw); animation-timing-function: ease-in-out; }
+	21.154%, 40.865% { opacity: 1; transform: none; animation-timing-function: ease-in-out; }
+	43.269%, 100% { opacity: 0; transform: translateY(-1cqw); }
+}
+.tb-l2 { animation: tb-l2 20.8s linear infinite; }
+@keyframes tb-l2 {
+	0%, 43.269% { opacity: 0; transform: translateY(1cqw); animation-timing-function: ease-in-out; }
+	46.154%, 65.865% { opacity: 1; transform: none; animation-timing-function: ease-in-out; }
+	68.269%, 100% { opacity: 0; transform: translateY(-1cqw); }
+}
+.tb-l3 { animation: tb-l3 20.8s linear infinite; }
+@keyframes tb-l3 {
+	0%, 68.269% { opacity: 0; transform: translateY(1cqw); animation-timing-function: ease-in-out; }
+	71.154%, 90.865% { opacity: 1; transform: none; animation-timing-function: ease-in-out; }
+	93.269%, 100% { opacity: 0; transform: translateY(-1cqw); }
+}
+
+/* Small columns: larger label so that it stays readable. */
+@container (max-width: 460px) {
+	.tb-head {
+		font-size: 3.5cqw;
+	}
+}
+
+/* ---------- Videos ---------- */
+.course-video {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	pointer-events: none;
+}
+
+.wk-video {
+	position: absolute;
+	left: -2.3cqw;
+	top: -1.8cqw;
+	width: 100cqw;
+	height: 75cqw;
+	background: center / 100% 100% no-repeat;
+}
+
+/* The exam has no grey stage: its window is the picture. */
+.course-anim--exam {
+	border-radius: 0;
+}
+
+.ex-wide,
+.ex-close {
+	overflow: hidden;
+	background: #FFFFFF center / 100% 100% no-repeat;
+}
+
+.ex-wide {
+	aspect-ratio: 1238 / 762;
+	border-radius: 2.9cqw;
+	background-color: #E7E0FB;
+}
+
+.ex-close {
+	display: none;
+	aspect-ratio: 1 / 1;
+	border-radius: 16px;
+}
+
+@container (max-width: 460px) {
+	.ex-wide {
+		display: none;
+	}
+
+	.ex-close {
+		display: block;
+	}
+}
+
+/* ---------- Corners on tablet and mobile (Elementor's breakpoints) ---------- */
+@media (max-width: 1024px) {
+	.course-anim:not(.course-anim--exam) {
+		border-radius: 18px;
+	}
+}
+
+@media (max-width: 767px) {
+	.course-anim:not(.course-anim--exam) {
+		border-radius: 16px;
+	}
+}
+
+/* ---------- Reduced motion: still scenes ---------- */
+@media (prefers-reduced-motion: reduce) {
+	.course-anim * {
+		animation: none !important;
+	}
+
+	.course-video {
+		display: none;
+	}
+}
